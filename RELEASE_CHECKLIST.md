@@ -1,34 +1,23 @@
-# GitHub 发布前检查清单
+# 文档维护与发布规范
 
-建议仓库名：`antigravity-cli-diagnostics`。
+本规范适用于本仓库后续说明文档、诊断记录和发布规范的更新。现有脚本、历史 Tag 和 Release 不因文档维护而删除、修改或重新发布。
 
-## 内容检查
+## 更新前检查
 
-- [ ] 在独立项目目录工作，而非直接上传整个软件工具目录。
-- [ ] 核实 README、故障分析、测试报告之间的版本和平台一致。
-- [ ] 确认实测、使用者自述和推断已明确区分。
-- [ ] 不将单次 OK、版本输出或签名状态表述为长期可用性保证。
-- [ ] 移除个人用户名、完整本机路径、账号、凭据、代理信息和项目私密数据。
-- [ ] 只提交经过审查的研究文档；不提交第三方程序、修改程序、备份、资格绕过脚本或二进制补丁。
-- [ ] 检查 `.gitignore`；注意忽略规则不会自动移除已跟踪文件。
-- [ ] 核实自有内容的版权和任何引用、转载材料的授权。
-- [x] 按作者提供的方案准备 MIT LICENSE。
-- [ ] 发布前确认版权声明中的权利主体准确，MIT 授权仅涵盖有权授权的自有内容。
+- [ ] 核对 README、诊断报告与测试报告中的 CLI 版本、平台和验证状态。
+- [ ] 区分作者自述、已核实事实、分析推断和未验证事项。
+- [ ] 如引用历史附件或标签，仅陈述已核实的元数据，不将其等同于当前主分支内容。
+- [ ] 检查 Markdown 链接、格式与术语，移除过时说明及未经证实的承诺。
+- [ ] 排除凭据、个人数据、私有路径和其他无关敏感信息。
+- [ ] 确认本次变更仅涉及文档，无脚本、二进制或历史发布变更。
 
-## 仓库准备
+## 版本记录
 
-- [ ] 通过 https://github.com/new 创建独立仓库，先选择 Private。
-- [ ] 添加已审查的文档，并逐个检查待提交文件清单。
-- [ ] 检查首个提交的内容、文件名、README 渲染效果。
-- [ ] 根据仓库可用功能启用秘密扫描和推送保护。
-- [ ] 填写维护者认可的私密安全反馈渠道。
-- [ ] 仅在全部审核通过后考虑公开可见性；在此之前不创建公开 Release。
+- 文档更新通过普通 Git 提交记录，使用清晰的提交说明。
+- CLI 版本号用于标识研究对象，不等同于文档修订号。
+- 已发布历史标签保持原有指向；不为文档勘误重写历史。
+- 需要单独发布文档时，仅发布审查后的文档内容，不附带脚本或第三方程序。
 
-## GitHub 官方参考
+## 完成标准
 
-- 仓库创建：https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository
-- 仓库快速入门：https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories
-- 仓库安全：https://docs.github.com/en/code-security/getting-started/quickstart-for-securing-your-repository
-- 敏感信息清理：https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository
-
-完成此清单不代表第三方软件服务许可、账号资格或法律合规已经获得认可。
+复核变更文件清单，确认文档之间的描述一致，并如实记录未验证事项。普通问题与敏感安全问题按 [SECURITY.md](SECURITY.md) 反馈。MIT 许可仅涵盖有权授权的自有内容。
